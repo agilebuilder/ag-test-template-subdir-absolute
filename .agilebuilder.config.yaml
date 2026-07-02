@@ -1,0 +1,9 @@
+version: '1.0'
+name: template-subdir-absolute
+source:
+  subdir: "/tmp/absolute"
+variables:
+  enabled: true
+  delimiter: "%"
+  filePatterns:
+    mode: all
